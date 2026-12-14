@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101322">
+  <title>AI Video Factory</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">▶</div>
+    <div>
+      <div class="brand">AI VIDEO FACTORY</div>
+      <div class="subbrand">Studio produksi video berbasis AI</div>
+    </div>
+    <span class="status"><i></i> Tahap 1 · Fondasi</span>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">WORKSPACE BARU</p>
+      <h1>Ubah ide menjadi rencana video.</h1>
+      <p class="muted">Tahap pertama menyiapkan dashboard dan pembuat prompt. Mesin AI dan render MP4 akan dihubungkan pada tahap berikutnya.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">01 / INPUT</p>
+          <h2>Rancang video</h2>
+        </div>
+        <span class="tag">Tidak perlu API key</span>
+      </div>
+
+      <label for="idea">Ide atau cerita video</label>
+      <textarea id="idea" rows="4" placeholder="Contoh: Buat video edukasi singkat tentang cara kerja panel surya..."></textarea>
+
+      <div class="grid">
+        <div>
+          <label for="style">Gaya visual</label>
+          <select id="style">
+            <option>Animasi 3D sinematik</option>
+            <option>Realistis / cinematic</option>
+            <option>Anime</option>
+            <option>Motion graphics</option>
+            <option>Dokumenter</option>
+            <option>Video promosi produk</option>
+          </select>
+        </div>
+        <div>
+          <label for="ratio">Rasio video</label>
+          <select id="ratio">
+            <option value="9:16">Vertikal 9:16</option>
+            <option value="16:9">Horizontal 16:9</option>
+            <option value="1:1">Kotak 1:1</option>
+          </select>
+        </div>
+        <div>
+          <label for="duration">Durasi target</label>
+          <select id="duration">
+            <option value="15 detik">15 detik</option>
+            <option value="30 detik" selected>30 detik</option>
+            <option value="45 detik">45 detik</option>
+            <option value="60 detik">60 detik</option>
+            <option value="90 detik">90 detik</option>
+          </select>
+        </div>
+        <div>
+          <label for="language">Bahasa narasi</label>
+          <select id="language">
+            <option>Bahasa Indonesia</option>
+            <option>English</option>
+            <option>Tanpa narasi</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="buildPrompt" class="primary">Buat prompt produksi</button>
+        <button id="clearForm" class="secondary" type="button">Bersihkan</button>
+      </div>
+      <p id="notice" class="notice" aria-live="polite">Isi ide video, lalu buat prompt produksi.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">02 / PROMPT</p>
+          <h2>Prompt produksi</h2>
+        </div>
+        <button id="copyPrompt" class="secondary small" type="button">Salin prompt</button>
+      </div>
+      <pre id="promptOutput" class="prompt-output">Prompt akan muncul di sini setelah kamu menekan “Buat prompt produksi”.</pre>
+    </section>
+
+    <section class="panel roadmap">
+      <p class="eyebrow">03 / STATUS PEMBANGUNAN</p>
+      <h2>Modul platform</h2>
+      <div class="module"><span class="done">✓</span><div><b>Dashboard dan pembuat prompt</b><small>Aktif pada Tahap 1</small></div></div>
+      <div class="module"><span class="pending">2</span><div><b>Koneksi penyedia AI visual/video</b><small>Belum dihubungkan · perlu memilih API yang bisa diuji dan sesuai anggaran</small></div></div>
+      <div class="module"><span class="pending">3</span><div><b>Mesin render MP4 dan audio</b><small>Belum dihubungkan · tahap berikutnya</small></div></div>
+      <div class="module"><span class="pending">4</span><div><b>Preview, unduh, dan riwayat proyek</b><small>Belum dihubungkan · tahap berikutnya</small></div></div>
+      <div class="warning"><b>Penting:</b> Tombol pada tahap ini hanya menyusun prompt. Aplikasi belum membuat video atau mengirim data ke layanan AI. Ini disengaja agar belum ada biaya API.</div>
+    </section>
+    <footer>AI Video Factory · Proyek baru · Tahap 1</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
